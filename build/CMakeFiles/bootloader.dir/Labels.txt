@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/root/secure_biometric_node/build/CMakeFiles/bootloader
+/root/secure_biometric_node/build/CMakeFiles/bootloader.rule
+/root/secure_biometric_node/build/CMakeFiles/bootloader-complete.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/root/secure_biometric_node/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

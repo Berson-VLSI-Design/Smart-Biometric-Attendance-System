@@ -1,0 +1,94 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=2e500h (189696) map[0m
+[0;32mI (139) esp_image: segment 1: paddr=0003e528 vaddr=3fc99500 size=01af0h (  6896) load[0m
+[0;32mI (140) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=984f4h (623860) map[0m
+[0;32mI (254) esp_image: segment 3: paddr=000d851c vaddr=3fc9aff0 size=030c8h ( 12488) load[0m
+[0;32mI (257) esp_image: segment 4: paddr=000db5ec vaddr=40374000 size=15418h ( 87064) load[0m
+[0;32mI (288) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (288) boot: Disabling RNG early entropy source...[0m
+[0;32mI (299) cpu_start: Multicore app[0m
+[0;32mI (309) cpu_start: Pro cpu start user code[0m
+[0;32mI (309) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (309) cpu_start: Application information:[0m
+[0;32mI (312) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (318) cpu_start: App version:      1[0m
+[0;32mI (323) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (329) cpu_start: ELF file SHA256:  7d40598dc...[0m
+[0;32mI (334) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (340) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (345) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (350) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (355) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (362) heap_init: At 3FCA21A8 len 00047568 (285 KiB): RAM[0m
+[0;32mI (368) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (374) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (380) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (387) spi_flash: detected chip: mxic[0m
+[0;32mI (391) spi_flash: flash io: dio[0m
+[0;32mI (395) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (402) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (409) main_task: Started on CPU0[0m
+[0;32mI (419) main_task: Calling app_main()[0m
+
+--- SECURE BIOMETRIC NODE: TLS PHASE ---
+[0;32mI (439) SECURE_NODE: Starting WiFi...[0m
+[0;32mI (439) pp: pp rom version: e7ae62f[0m
+[0;32mI (439) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (449) wifi:wifi driver task: 3fcac454, prio:23, stack:6656, core=0[0m
+[0;32mI (459) wifi:wifi firmware version: cca9783[0m
+[0;32mI (459) wifi:wifi certification version: v7.0[0m
+[0;32mI (459) wifi:config NVS flash: enabled[0m
+[0;32mI (459) wifi:config nano formating: disabled[0m
+[0;32mI (469) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (469) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (469) wifi:Init management short buffer num: 32[0m
+[0;32mI (479) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (479) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (489) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (489) wifi:Init static rx buffer num: 10[0m
+[0;32mI (489) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (499) wifi_init: rx ba win: 6[0m
+[0;32mI (499) wifi_init: tcpip mbox: 32[0m
+[0;32mI (509) wifi_init: udp mbox: 6[0m
+[0;32mI (509) wifi_init: tcp mbox: 6[0m
+[0;32mI (509) wifi_init: tcp tx win: 5760[0m
+[0;32mI (519) wifi_init: tcp rx win: 5760[0m
+[0;32mI (519) wifi_init: tcp mss: 1440[0m
+[0;32mI (529) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (529) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (539) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (579) wifi:mode : sta (80:b5:4e:d7:ad:94)[0m
+[0;32mI (579) wifi:enable tsf[0m
+[0;33mW (2989) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (5399) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (7809) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (10229) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (12639) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (15049) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (17459) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (19869) SECURE_NODE: WiFi disconnected. Retrying...[0m
+[0;33mW (22279) SECURE_NODE: WiFi disconnected. Retrying...[0m

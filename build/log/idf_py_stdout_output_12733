@@ -1,0 +1,236 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=22524h (140580) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0003254c vaddr=3fc9b600 size=050c4h ( 20676) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=00037618 vaddr=40374000 size=08a00h ( 35328) load[0m
+[0;32mI (143) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=a595ch (678236) map[0m
+[0;32mI (264) esp_image: segment 4: paddr=000e5984 vaddr=4037ca00 size=0eb28h ( 60200) load[0m
+[0;32mI (287) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (287) boot: Disabling RNG early entropy source...[0m
+[0;32mI (298) cpu_start: Multicore app[0m
+[0;32mI (308) cpu_start: Pro cpu start user code[0m
+[0;32mI (308) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (308) cpu_start: Application information:[0m
+[0;32mI (311) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (317) cpu_start: App version:      1[0m
+[0;32mI (322) cpu_start: Compile time:     Apr  5 2026 01:13:20[0m
+[0;32mI (328) cpu_start: ELF file SHA256:  c1922e3c6...[0m
+[0;32mI (333) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (339) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (344) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (349) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (354) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (361) heap_init: At 3FCA4D68 len 000449A8 (274 KiB): RAM[0m
+[0;32mI (367) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (373) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (379) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: mxic[0m
+[0;32mI (390) spi_flash: flash io: dio[0m
+[0;32mI (394) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (401) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (408) main_task: Started on CPU0[0m
+[0;32mI (418) main_task: Calling app_main()[0m
+
+--- SECURE BIOMETRIC NODE: DISTRIBUTED CLOUD MODE ---
+[0;32mI (438) SSD1306: New i2c driver is used[0m
+[0;32mI (438) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (438) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (448) SSD1306: OLED configured successfully[0m
+[NETWORK] Connecting to Mobile WiFi Hotspot...
+[0;32mI (528) example_connect: Start example_connect.[0m
+[0;32mI (528) pp: pp rom version: e7ae62f[0m
+[0;32mI (528) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (538) wifi:wifi driver task: 3fcaf24c, prio:23, stack:6656, core=0[0m
+[0;32mI (548) wifi:wifi firmware version: cca9783[0m
+[0;32mI (548) wifi:wifi certification version: v7.0[0m
+[0;32mI (548) wifi:config NVS flash: enabled[0m
+[0;32mI (548) wifi:config nano formating: disabled[0m
+[0;32mI (548) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (558) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (558) wifi:Init management short buffer num: 32[0m
+[0;32mI (568) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (568) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (578) wifi:Init static rx buffer num: 10[0m
+[0;32mI (578) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (588) wifi_init: rx ba win: 6[0m
+[0;32mI (588) wifi_init: tcpip mbox: 32[0m
+[0;32mI (588) wifi_init: udp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp tx win: 5760[0m
+[0;32mI (608) wifi_init: tcp rx win: 5760[0m
+[0;32mI (608) wifi_init: tcp mss: 1440[0m
+[0;32mI (608) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (618) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (618) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (668) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (728) wifi:mode : sta (80:b5:4e:d7:ad:94)[0m
+[0;32mI (728) wifi:enable tsf[0m
+[0;32mI (728) example_connect: Connecting to F5...[0m
+[0;33mW (728) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (738) example_connect: Waiting for IP(s)[0m
+[0;32mI (3148) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (3148) wifi:state: init -> auth (b0)[0m
+[0;32mI (3158) wifi:state: auth -> assoc (0)[0m
+[0;32mI (3178) wifi:state: assoc -> run (10)[0m
+[0;32mI (3278) wifi:connected with F5, aid = 4, channel 1, BW20, bssid = e2:e1:82:57:74:25[0m
+[0;32mI (3278) wifi:security: WPA2-PSK, phy: bgn, rssi: -38[0m
+[0;32mI (3278) wifi:pm start, type: 1[0m
+
+[0;32mI (3278) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (3288) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (3298) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (3298) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (3308) wifi:<ba-add>idx:0 (ifx:0, e2:e1:82:57:74:25), tid:0, ssn:0, winSize:64[0m
+[0;32mI (4298) esp_netif_handlers: example_netif_sta ip: 10.80.92.155, mask: 255.255.255.0, gw: 10.80.92.43[0m
+[0;32mI (4298) example_connect: Got IPv4 event: Interface "example_netif_sta" address: 10.80.92.155[0m
+[0;32mI (4528) example_connect: Got IPv6 event: Interface "example_netif_sta" address: fe80:0000:0000:0000:82b5:4eff:fed7:ad94, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (4528) example_common: Connected to example_netif_sta[0m
+[0;32mI (4538) example_common: - IPv4 address: 10.80.92.155,[0m
+[0;32mI (4538) example_common: - IPv6 address: fe80:0000:0000:0000:82b5:4eff:fed7:ad94, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[CLOUD] Connecting to HiveMQ Broker...
+
+[COMMAND] Switching to Enrollment Mode for Berson Meshak
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0b0020 size=22524h (140580) map[0m
+[0;32mI (130) esp_image: segment 1: paddr=0003254c vaddr=3fc9b600 size=050c4h ( 20676) load[0m
+[0;32mI (135) esp_image: segment 2: paddr=00037618 vaddr=40374000 size=08a00h ( 35328) load[0m
+[0;32mI (143) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=a595ch (678236) map[0m
+[0;32mI (264) esp_image: segment 4: paddr=000e5984 vaddr=4037ca00 size=0eb28h ( 60200) load[0m
+[0;32mI (287) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (287) boot: Disabling RNG early entropy source...[0m
+[0;32mI (298) cpu_start: Multicore app[0m
+[0;32mI (308) cpu_start: Pro cpu start user code[0m
+[0;32mI (308) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (308) cpu_start: Application information:[0m
+[0;32mI (311) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (317) cpu_start: App version:      1[0m
+[0;32mI (322) cpu_start: Compile time:     Apr  5 2026 01:13:20[0m
+[0;32mI (328) cpu_start: ELF file SHA256:  c1922e3c6...[0m
+[0;32mI (333) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (339) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (344) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (349) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (354) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (361) heap_init: At 3FCA4D68 len 000449A8 (274 KiB): RAM[0m
+[0;32mI (367) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (373) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (379) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (386) spi_flash: detected chip: mxic[0m
+[0;32mI (390) spi_flash: flash io: dio[0m
+[0;32mI (394) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (401) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (408) main_task: Started on CPU0[0m
+[0;32mI (418) main_task: Calling app_main()[0m
+
+--- SECURE BIOMETRIC NODE: DISTRIBUTED CLOUD MODE ---
+[0;32mI (438) SSD1306: New i2c driver is used[0m
+[0;32mI (438) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (438) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (448) SSD1306: OLED configured successfully[0m
+[NETWORK] Connecting to Mobile WiFi Hotspot...
+[0;32mI (528) example_connect: Start example_connect.[0m
+[0;32mI (528) pp: pp rom version: e7ae62f[0m
+[0;32mI (528) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (538) wifi:wifi driver task: 3fcaf24c, prio:23, stack:6656, core=0[0m
+[0;32mI (548) wifi:wifi firmware version: cca9783[0m
+[0;32mI (548) wifi:wifi certification version: v7.0[0m
+[0;32mI (548) wifi:config NVS flash: enabled[0m
+[0;32mI (548) wifi:config nano formating: disabled[0m
+[0;32mI (548) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (558) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (558) wifi:Init management short buffer num: 32[0m
+[0;32mI (568) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (568) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (578) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (578) wifi:Init static rx buffer num: 10[0m
+[0;32mI (578) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (588) wifi_init: rx ba win: 6[0m
+[0;32mI (588) wifi_init: tcpip mbox: 32[0m
+[0;32mI (588) wifi_init: udp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp mbox: 6[0m
+[0;32mI (598) wifi_init: tcp tx win: 5760[0m
+[0;32mI (608) wifi_init: tcp rx win: 5760[0m
+[0;32mI (608) wifi_init: tcp mss: 1440[0m
+[0;32mI (608) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (618) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (618) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;32mI (668) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (688) wifi:mode : sta (80:b5:4e:d7:ad:94)[0m
+[0;32mI (688) wifi:enable tsf[0m
+[0;32mI (688) example_connect: Connecting to F5...[0m
+[0;33mW (688) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (698) example_connect: Waiting for IP(s)[0m
+[0;32mI (3098) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (3108) wifi:state: init -> auth (b0)[0m
+[0;32mI (3118) wifi:state: auth -> init (1c0)[0m
+[0;32mI (3118) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (3118) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (5538) example_connect: Wi-Fi disconnected, trying to reconnect...[0m
+[0;32mI (7948) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1[0m
+[0;32mI (7948) wifi:state: init -> auth (b0)[0m
+[0;32mI (7958) wifi:state: auth -> assoc (0)[0m
+[0;32mI (8038) wifi:state: assoc -> run (10)[0m
+[0;32mI (8068) wifi:connected with F5, aid = 5, channel 1, BW20, bssid = e2:e1:82:57:74:25[0m
+[0;32mI (8068) wifi:security: WPA2-PSK, phy: bgn, rssi: -49[0m
+[0;32mI (8068) wifi:pm start, type: 1[0m
+
+[0;32mI (8068) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (8078) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (8088) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (8088) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (8118) wifi:<ba-add>idx:0 (ifx:0, e2:e1:82:57:74:25), tid:0, ssn:0, winSize:64[0m
+[0;32mI (9088) esp_netif_handlers: example_netif_sta ip: 10.80.92.155, mask: 255.255.255.0, gw: 10.80.92.43[0m
+[0;32mI (9088) example_connect: Got IPv4 event: Interface "example_netif_sta" address: 10.80.92.155[0m
+[0;32mI (9528) example_connect: Got IPv6 event: Interface "example_netif_sta" address: fe80:0000:0000:0000:82b5:4eff:fed7:ad94, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[0;32mI (9528) example_common: Connected to example_netif_sta[0m
+[0;32mI (9538) example_common: - IPv4 address: 10.80.92.155,[0m
+[0;32mI (9538) example_common: - IPv6 address: fe80:0000:0000:0000:82b5:4eff:fed7:ad94, type: ESP_IP6_ADDR_IS_LINK_LOCAL[0m
+[CLOUD] Connecting to HiveMQ Broker...

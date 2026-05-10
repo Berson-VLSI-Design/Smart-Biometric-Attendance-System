@@ -1,0 +1,10 @@
+CMake Error at /root/esp/esp-idf/tools/cmake/build.cmake:290 (message):
+  Failed to resolve component 'protocol_examples_common'.
+Call Stack (most recent call first):
+  /root/esp/esp-idf/tools/cmake/build.cmake:326 (__build_resolve_and_add_req)
+  /root/esp/esp-idf/tools/cmake/build.cmake:629 (__build_expand_requirements)
+  /root/esp/esp-idf/tools/cmake/project.cmake:612 (idf_build_process)
+  CMakeLists.txt:7 (project)
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

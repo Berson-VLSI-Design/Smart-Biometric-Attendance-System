@@ -1,0 +1,2 @@
+source /root/secure_biometric_node/build/bootloader/gdbinit/symbols
+source /root/secure_biometric_node/build/bootloader/gdbinit/connect

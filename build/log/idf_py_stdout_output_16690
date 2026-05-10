@@ -1,0 +1,152 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=1e5c8h (124360) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=0002e5f0 vaddr=3fc99500 size=01a28h (  6696) load[0m
+[0;32mI (129) esp_image: segment 2: paddr=00030020 vaddr=42000020 size=980d0h (622800) map[0m
+[0;32mI (243) esp_image: segment 3: paddr=000c80f8 vaddr=3fc9af28 size=03190h ( 12688) load[0m
+[0;32mI (246) esp_image: segment 4: paddr=000cb290 vaddr=40374000 size=15418h ( 87064) load[0m
+[0;32mI (276) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (276) boot: Disabling RNG early entropy source...[0m
+[0;32mI (288) cpu_start: Multicore app[0m
+[0;32mI (297) cpu_start: Pro cpu start user code[0m
+[0;32mI (297) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (297) cpu_start: Application information:[0m
+[0;32mI (300) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (306) cpu_start: App version:      1[0m
+[0;32mI (311) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (317) cpu_start: ELF file SHA256:  5b2942edf...[0m
+[0;32mI (322) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (329) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (333) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (338) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (343) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (350) heap_init: At 3FCA21A0 len 00047570 (285 KiB): RAM[0m
+[0;32mI (356) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (362) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (368) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (376) spi_flash: detected chip: mxic[0m
+[0;32mI (379) spi_flash: flash io: dio[0m
+[0;32mI (383) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (390) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (398) main_task: Started on CPU0[0m
+[0;32mI (408) main_task: Calling app_main()[0m
+
+--- SECURE BIOMETRIC NODE: CLOUD PHASE ---
+[0;32mI (418) SECURE_NODE: Starting WiFi...[0m
+[0;32mI (418) pp: pp rom version: e7ae62f[0m
+[0;32mI (418) net80211: net80211 rom version: e7ae62f[0m
+[0;32mI (448) wifi:wifi driver task: 3fcac394, prio:23, stack:6656, core=0[0m
+[0;32mI (448) wifi:wifi firmware version: cca9783[0m
+[0;32mI (448) wifi:wifi certification version: v7.0[0m
+[0;32mI (448) wifi:config NVS flash: enabled[0m
+[0;32mI (448) wifi:config nano formating: disabled[0m
+[0;32mI (458) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (458) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (458) wifi:Init management short buffer num: 32[0m
+[0;32mI (468) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (468) wifi:Init static tx FG buffer num: 2[0m
+[0;32mI (478) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (478) wifi:Init static rx buffer num: 10[0m
+[0;32mI (488) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (488) wifi_init: rx ba win: 6[0m
+[0;32mI (488) wifi_init: tcpip mbox: 32[0m
+[0;32mI (498) wifi_init: udp mbox: 6[0m
+[0;32mI (498) wifi_init: tcp mbox: 6[0m
+[0;32mI (498) wifi_init: tcp tx win: 5760[0m
+[0;32mI (508) wifi_init: tcp rx win: 5760[0m
+[0;32mI (508) wifi_init: tcp mss: 1440[0m
+[0;32mI (518) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (518) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (538) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10[0m
+[0;33mW (538) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (578) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (598) wifi:mode : sta (80:b5:4e:d7:ad:94)[0m
+[0;32mI (598) wifi:enable tsf[0m
+[0;32mI (1308) wifi:new:<6,0>, old:<1,0>, ap:<255,255>, sta:<6,0>, prof:1[0m
+[0;32mI (1308) wifi:state: init -> auth (b0)[0m
+[0;32mI (1318) wifi:state: auth -> assoc (0)[0m
+[0;32mI (1398) wifi:state: assoc -> run (10)[0m
+[0;32mI (1428) wifi:connected with F5, aid = 2, channel 6, BW20, bssid = 1a:43:d9:42:74:99[0m
+[0;32mI (1438) wifi:security: WPA2-PSK, phy: bgn, rssi: -36[0m
+[0;32mI (1448) wifi:pm start, type: 1[0m
+
+[0;32mI (1448) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1448) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0m
+[0;32mI (1468) wifi:<ba-add>idx:0 (ifx:0, 1a:43:d9:42:74:99), tid:0, ssn:0, winSize:64[0m
+[0;32mI (1488) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1488) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (2458) esp_netif_handlers: sta ip: 10.167.107.155, mask: 255.255.255.0, gw: 10.167.107.63[0m
+[0;32mI (2458) SECURE_NODE: Got IP: 10.167.107.155[0m
+[0;32mI (2598) SECURE_NODE: Starting MQTT Client...[0m
+[0;32mI (2598) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (2598) main_task: Returned from app_main()[0m
+[0;32mI (3468) SECURE_NODE: MQTT Connected to HiveMQ![0m
+[0;32mI (13468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (23468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (33468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (43468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (53468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (63468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (73468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (83468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (93468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (103468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (113468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (123468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (133468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (143468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (153468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (163468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (173468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (183468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (193468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (203468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (213468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (223468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (233468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (243468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (253468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (263468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (273468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (283468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (293468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (303468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (313468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (323468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (333468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (343468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (353468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (363468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (373468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (383468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (393468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (403468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (413468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (423468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (433468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (443468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (453468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m
+[0;32mI (463468) SECURE_NODE: Simulating Fingerprint Scan... Publishing to MQTT[0m

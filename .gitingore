@@ -1,0 +1,18 @@
+# ESP-IDF Build Files
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+
+# Python Virtual Environment & Caches
+cloud_dashboard/venv/
+cloud_dashboard/__pycache__/
+*.pyc
+
+# Local Database Files (Keep your test data private)
+cloud_dashboard/*.db
+
+# OS Generated Files
+.DS_Store
+Thumbs.db

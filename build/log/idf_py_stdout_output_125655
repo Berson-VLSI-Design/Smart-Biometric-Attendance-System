@@ -1,0 +1,11 @@
+[0/1] Re-running CMake...
+-- Component directory /root/esp/esp-idf/components/esp_vfs_console does not contain a CMakeLists.txt file. No component will be added
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Processing 1 dependencies:
+NOTICE: [1/1] idf (5.2.6)
+-- Configuring incomplete, errors occurred!
+See also "/root/secure_biometric_node/build/CMakeFiles/CMakeOutput.log".
+FAILED: build.ninja 
+/usr/bin/cmake --regenerate-during-build -S/root/secure_biometric_node -B/root/secure_biometric_node/build

@@ -1,0 +1,1459 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0cd10h ( 52496) map[0m
+[0;32mI (114) esp_image: segment 1: paddr=0001cd38 vaddr=3fc94200 size=03144h ( 12612) load[0m
+[0;32mI (117) esp_image: segment 2: paddr=0001fe84 vaddr=40374000 size=00194h (   404) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=199ech (104940) map[0m
+[0;32mI (149) esp_image: segment 4: paddr=00039a14 vaddr=40374194 size=0ff8ch ( 65420) load[0m
+[0;32mI (170) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (170) boot: Disabling RNG early entropy source...[0m
+[0;32mI (182) cpu_start: Multicore app[0m
+[0;32mI (191) cpu_start: Pro cpu start user code[0m
+[0;32mI (191) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (191) cpu_start: Application information:[0m
+[0;32mI (194) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (200) cpu_start: App version:      1[0m
+[0;32mI (205) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (211) cpu_start: ELF file SHA256:  88013117e...[0m
+[0;32mI (216) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (223) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (227) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (232) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (237) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (244) heap_init: At 3FC97C60 len 00051AB0 (326 KiB): RAM[0m
+[0;32mI (250) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (256) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (262) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (270) spi_flash: detected chip: mxic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;32mI (277) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (284) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (291) main_task: Started on CPU0[0m
+[0;32mI (301) main_task: Calling app_main()[0m
+Starting Smart Secure Node...
+[0;32mI (301) SSD1306: New i2c driver is used[0m
+[0;32mI (311) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (311) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (321) SSD1306: OLED configured successfully[0m
+[0;32mI (2461) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+[0;31mE (70631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70661) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70701) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+[0;31mE (70831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+[0;31mE (85051) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85051) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85061) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85081) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85101) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85101) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85111) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85131) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85151) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85151) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85181) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85201) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85201) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85201) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85231) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (85251) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (85251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (85251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87281) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87291) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87311) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87311) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87311) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87331) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87341) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87361) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87381) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87411) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87411) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87431) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+[0;31mE (87561) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87571) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87591) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87591) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87591) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87611) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87611) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87621) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87641) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87661) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87661) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87691) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87691) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (87711) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (87711) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (87711) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+ERROR: No clear print found.
+[0;31mE (88251) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88261) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88281) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88301) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88301) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88311) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88331) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88351) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88351) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88381) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88401) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88401) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (88431) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (88431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (88431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (90451) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (90451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (90461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (90481) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (90481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (90481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+[0;31mE (90681) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (90681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (90681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (90701) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (90701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (90701) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+[0;31mE (101631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101671) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101671) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101711) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101721) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101721) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (101731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (101741) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0cd10h ( 52496) map[0m
+[0;32mI (114) esp_image: segment 1: paddr=0001cd38 vaddr=3fc94200 size=03144h ( 12612) load[0m
+[0;32mI (117) esp_image: segment 2: paddr=0001fe84 vaddr=40374000 size=00194h (   404) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=199ech (104940) map[0m
+[0;32mI (149) esp_image: segment 4: paddr=00039a14 vaddr=40374194 size=0ff8ch ( 65420) load[0m
+[0;32mI (170) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (170) boot: Disabling RNG early entropy source...[0m
+[0;32mI (182) cpu_start: Multicore app[0m
+[0;32mI (191) cpu_start: Pro cpu start user code[0m
+[0;32mI (191) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (191) cpu_start: Application information:[0m
+[0;32mI (194) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (200) cpu_start: App version:      1[0m
+[0;32mI (205) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (211) cpu_start: ELF file SHA256:  88013117e...[0m
+[0;32mI (216) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (223) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (227) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (232) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (237) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (244) heap_init: At 3FC97C60 len 00051AB0 (326 KiB): RAM[0m
+[0;32mI (250) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (256) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (262) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (270) spi_flash: detected chip: mxic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;32mI (277) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (284) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (291) main_task: Started on CPU0[0m
+[0;32mI (301) main_task: Calling app_main()[0m
+Starting Smart Secure Node...
+[0;32mI (301) SSD1306: New i2c driver is used[0m
+[0;32mI (311) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (311) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (321) SSD1306: OLED configured successfully[0m
+[0;32mI (2461) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+[0;31mE (5091) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5091) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5091) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5101) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5111) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5111) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5121) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5141) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5141) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5171) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5191) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5201) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5211) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5221) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5221) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5241) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5271) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5291) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5301) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5311) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5321) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5321) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5341) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5371) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5391) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5391) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5421) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5471) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5471) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5491) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5501) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5501) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5511) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5521) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5541) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5571) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5571) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5591) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5601) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5611) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5611) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5621) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5671) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5711) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5721) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5721) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5741) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5751) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5761) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5771) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5791) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5801) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5811) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5821) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5821) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5841) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5871) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5891) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5891) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5901) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5911) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5921) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5941) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5951) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5971) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (5981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (5991) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6001) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6001) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6011) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6021) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6041) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6051) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6071) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6071) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6091) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6101) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6111) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6111) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6121) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6141) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6141) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6171) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6191) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6201) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6211) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6211) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6221) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6241) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6271) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6291) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6301) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6311) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6321) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6321) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6341) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6371) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6391) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6391) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6421) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6461) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6471) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6491) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6501) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6501) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6511) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6521) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6541) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6571) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6571) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6591) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6601) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6611) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6611) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6621) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6671) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6711) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6711) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6721) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6741) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6751) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6761) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6771) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6791) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6801) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6811) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6821) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6821) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6841) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6871) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6891) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6891) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6901) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6911) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6921) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6941) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6951) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6971) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (6981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (6991) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7001) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7001) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7011) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7021) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7041) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7051) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7071) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7071) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7091) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7101) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7111) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7111) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7121) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7141) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7141) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7171) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7191) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7201) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7211) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7211) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7221) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7241) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7271) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7291) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7301) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7311) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7321) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7321) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7341) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7371) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7391) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7391) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7421) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7461) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7471) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7491) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7501) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7501) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7511) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7521) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7541) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7571) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7571) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7591) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7601) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7611) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7611) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7621) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7641) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7671) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7711) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7711) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7721) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7741) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7751) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7761) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7771) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7791) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7801) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7811) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7821) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7821) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7841) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7871) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7891) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7891) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7901) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7911) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7921) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7921) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7941) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7951) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7971) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (7981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (7991) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8001) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8001) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8011) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8021) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8041) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8051) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8071) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8071) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8091) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8101) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8111) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8111) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8121) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8141) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8141) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8171) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8171) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8191) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8201) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8211) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8211) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8221) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8241) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8271) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8291) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8301) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8311) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8321) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8321) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8341) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8371) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8391) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8391) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8421) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8421) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (8451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (8461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+[0;31mE (11271) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11271) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11271) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11291) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11301) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11301) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11311) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11321) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11401) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11401) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11411) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11411) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11421) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11441) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11471) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11491) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11501) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11511) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11521) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11521) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11541) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11551) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11561) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (11561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (11571) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0cd10h ( 52496) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=0001cd38 vaddr=3fc94200 size=03144h ( 12612) load[0m
+[0;32mI (117) esp_image: segment 2: paddr=0001fe84 vaddr=40374000 size=00194h (   404) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=199ech (104940) map[0m
+[0;32mI (149) esp_image: segment 4: paddr=00039a14 vaddr=40374194 size=0ff8ch ( 65420) load[0m
+[0;32mI (170) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (170) boot: Disabling RNG early entropy source...[0m
+[0;32mI (182) cpu_start: Multicore app[0m
+[0;32mI (191) cpu_start: Pro cpu start user code[0m
+[0;32mI (191) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (191) cpu_start: Application information:[0m
+[0;32mI (194) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (201) cpu_start: App version:      1[0m
+[0;32mI (205) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (211) cpu_start: ELF file SHA256:  88013117e...[0m
+[0;32mI (216) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (223) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (227) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (232) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (237) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (244) heap_init: At 3FC97C60 len 00051AB0 (326 KiB): RAM[0m
+[0;32mI (250) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (256) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (263) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (270) spi_flash: detected chip: mxic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;32mI (277) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (284) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (292) main_task: Started on CPU0[0m
+[0;32mI (302) main_task: Calling app_main()[0m
+Starting Smart Secure Node...
+[0;32mI (302) SSD1306: New i2c driver is used[0m
+[0;32mI (312) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (312) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (322) SSD1306: OLED configured successfully[0m
+[0;31mE (2402) i2c.master: I2C hardware timeout detected[0m
+[0;31mE (2402) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (2402) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;32mI (2472) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+[0;31mE (19002) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (19002) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (19032) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (19032) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (19042) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (19042) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (19062) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (19062) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (19082) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (19082) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xb (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3810,len:0x1870
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xcec
+load:0x403cc700,len:0x2ec8
+entry 0x403c9918
+[0;32mI (27) boot: ESP-IDF v5.2.6-721-gbbc82ab138 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Mar  1 2026 02:01:57[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0cd10h ( 52496) map[0m
+[0;32mI (114) esp_image: segment 1: paddr=0001cd38 vaddr=3fc94200 size=03144h ( 12612) load[0m
+[0;32mI (117) esp_image: segment 2: paddr=0001fe84 vaddr=40374000 size=00194h (   404) load[0m
+[0;32mI (122) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=199ech (104940) map[0m
+[0;32mI (149) esp_image: segment 4: paddr=00039a14 vaddr=40374194 size=0ff8ch ( 65420) load[0m
+[0;32mI (170) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (170) boot: Disabling RNG early entropy source...[0m
+[0;32mI (182) cpu_start: Multicore app[0m
+[0;32mI (191) cpu_start: Pro cpu start user code[0m
+[0;32mI (191) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (191) cpu_start: Application information:[0m
+[0;32mI (194) cpu_start: Project name:     secure_biometric_node[0m
+[0;32mI (200) cpu_start: App version:      1[0m
+[0;32mI (205) cpu_start: Compile time:     Mar  1 2026 02:01:41[0m
+[0;32mI (211) cpu_start: ELF file SHA256:  88013117e...[0m
+[0;32mI (216) cpu_start: ESP-IDF:          v5.2.6-721-gbbc82ab138[0m
+[0;32mI (223) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (227) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (232) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (237) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (244) heap_init: At 3FC97C60 len 00051AB0 (326 KiB): RAM[0m
+[0;32mI (250) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (256) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (262) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (270) spi_flash: detected chip: mxic[0m
+[0;32mI (273) spi_flash: flash io: dio[0m
+[0;32mI (277) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (284) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (291) main_task: Started on CPU0[0m
+[0;32mI (301) main_task: Calling app_main()[0m
+Starting Smart Secure Node...
+[0;32mI (301) SSD1306: New i2c driver is used[0m
+[0;32mI (311) gpio: GPIO[1]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (311) gpio: GPIO[2]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (321) SSD1306: OLED configured successfully[0m
+[0;32mI (2461) gpio: GPIO[4]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+Wakeup triggered by Touch Ring!
+ERROR: No clear print found.
+Wakeup triggered by Touch Ring!
+SUCCESS: Fingerprint Scanned!
+[0;31mE (47531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (47531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (47631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (47631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (47731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (47731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (47831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (47831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (47931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (47931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (48931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (48931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (49931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (49931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (50931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (50931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (51931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (51931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (52931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (52931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (53931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (53931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (54931) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (54931) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55031) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55031) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55131) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55131) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55231) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55231) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55331) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55331) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55531) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55531) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55631) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55731) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55831) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55831) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55851) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (55851) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (55961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (55961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56061) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56161) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56261) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56461) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56561) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56661) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56761) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56761) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (56961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (56961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57061) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57151) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57351) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57451) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57551) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57651) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57751) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57851) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (57951) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (57951) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58051) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58051) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58151) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58351) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58451) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58551) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58651) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58651) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58751) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58851) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58851) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (58951) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (58951) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59051) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59051) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59151) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59151) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59251) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59251) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59351) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59351) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59431) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (59431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59441) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59551) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59551) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59621) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59621) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59621) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59631) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59641) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (59641) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59651) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59691) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59701) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59701) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59721) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (59721) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59731) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59741) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (59741) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59751) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (59961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (59961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60061) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60161) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60261) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60461) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60461) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60561) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60561) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60661) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60661) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60761) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60761) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60861) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60861) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (60961) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (60961) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61061) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61061) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61161) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61161) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61261) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61261) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61361) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61361) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61371) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (61371) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61391) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (61391) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61401) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61431) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61431) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61451) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (61451) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61451) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61471) i2c.master: I2C transaction timeout detected[0m
+[0;31mE (61471) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61471) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (61981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (61981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (62981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (62981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (63981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (63981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (64981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (64981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (65981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (65981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (66981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (66981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (67981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (67981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (68981) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (68981) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69481) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69481) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69581) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69581) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69681) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69681) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69781) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69781) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (69881) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (69881) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70081) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70081) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70181) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70181) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70281) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70281) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m
+[0;31mE (70381) i2c.master: i2c_master_transmit(1161): I2C transaction failed[0m
+[0;31mE (70381) SSD1306: Could not write to device [0x3c at 0]: 259 (ESP_ERR_INVALID_STATE)[0m

@@ -1,0 +1,84 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /root/secure_biometric_node/build/bootloader/esp-idf/esptool_py && /root/.espressif/python_env/idf5.2_py3.10_env/bin/python /root/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /root/secure_biometric_node/build/bootloader/bootloader.bin
+Bootloader binary size 0x5490 bytes. 0x2b70 bytes (34%) free.
+[2/8] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/secure_biometric_node.c.obj
+[3/8] Linking C static library esp-idf/main/libmain.a
+[4/8] Generating ld/sections.ld
+[5/8] Linking CXX executable secure_biometric_node.elf
+[6/8] Generating binary image from built executable
+esptool.py v4.11.0
+Creating esp32s3 image...
+Merged 2 ELF sections
+Successfully created esp32s3 image.
+Generated /root/secure_biometric_node/build/secure_biometric_node.bin
+[7/8] cd /root/secure_biometric_node/build/esp-idf/esptool_py && /root/.espressif/python_env/idf5.2_py3.10_env/bin/python /root/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /root/secure_biometric_node/build/partition_table/partition-table.bin /root/secure_biometric_node/build/secure_biometric_node.bin
+secure_biometric_node.bin binary size 0xe09f0 bytes. Smallest app partition is 0x100000 bytes. 0x1f610 bytes (12%) free.
+[7/8] cd /root/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/root/esp/esp-idf -D "SERIAL_TOOL=/root/.espressif/python_env/idf5.2_py3.10_env/bin/python;;/root/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/root/secure_biometric_node/build -P /root/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 secure_biometric_node.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.11.0
+Serial port /dev/ttyACM0
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 80:b5:4e:d7:ad:94
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000f0fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 21648 bytes to 13330...
+Writing at 0x00000000... (100 %)
+Wrote 21648 bytes (13330 compressed) at 0x00000000 in 0.6 seconds (effective 306.1 kbit/s)...
+Hash of data verified.
+Compressed 920048 bytes to 583706...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001de26... (5 %)
+Writing at 0x00026211... (8 %)
+Writing at 0x0002b214... (11 %)
+Writing at 0x000304be... (13 %)
+Writing at 0x000364f3... (16 %)
+Writing at 0x00040ce5... (19 %)
+Writing at 0x00046ffd... (22 %)
+Writing at 0x0004d0f4... (25 %)
+Writing at 0x0005348a... (27 %)
+Writing at 0x00059331... (30 %)
+Writing at 0x0005f0bd... (33 %)
+Writing at 0x00064ed8... (36 %)
+Writing at 0x0006b453... (38 %)
+Writing at 0x00071382... (41 %)
+Writing at 0x000768da... (44 %)
+Writing at 0x0007b96c... (47 %)
+Writing at 0x0008112e... (50 %)
+Writing at 0x000868d5... (52 %)
+Writing at 0x0008be08... (55 %)
+Writing at 0x0009127d... (58 %)
+Writing at 0x00096de9... (61 %)
+Writing at 0x0009cb90... (63 %)
+Writing at 0x000a2454... (66 %)
+Writing at 0x000a81db... (69 %)
+Writing at 0x000adf6c... (72 %)
+Writing at 0x000b3762... (75 %)
+Writing at 0x000b9337... (77 %)
+Writing at 0x000beec9... (80 %)
+Writing at 0x000c45bc... (83 %)
+Writing at 0x000cd113... (86 %)
+Writing at 0x000d33e2... (88 %)
+Writing at 0x000dab0c... (91 %)
+Writing at 0x000e0e7b... (94 %)
+Writing at 0x000e73a6... (97 %)
+Writing at 0x000ecdd4... (100 %)
+Wrote 920048 bytes (583706 compressed) at 0x00010000 in 14.0 seconds (effective 526.2 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 583.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
